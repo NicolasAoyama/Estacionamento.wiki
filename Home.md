@@ -1,6 +1,6 @@
 # O projeto foi realizado usando JAVA e SQL
 
->Ferramentas utilizadas:
+>Ferramentas utilizadas
 IntelliJ IDEA
 Postman API Platform
 PostgreSQL
