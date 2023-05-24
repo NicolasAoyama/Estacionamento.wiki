@@ -1,4 +1,4 @@
->O projeto foi realizado usando JAVA e SQL
+# O projeto foi realizado usando JAVA e SQL
 
 >Ferramentas utilizadas:
 >IntelliJ IDEA
